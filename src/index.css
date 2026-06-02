@@ -1,0 +1,257 @@
+@import "tailwindcss";
+
+:root {
+	font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	line-height: 1.5;
+	font-weight: 400;
+	color: #fafafa;
+	background: #09090b;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	min-width: 320px;
+	background: #09090b;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+a {
+	color: inherit;
+}
+
+.bg-glow-orb {
+	position: absolute;
+	pointer-events: none;
+	border-radius: 9999px;
+	filter: blur(64px);
+	mix-blend-mode: screen;
+	will-change: transform, opacity;
+}
+
+.bg-glow-orb-one {
+	top: 4rem;
+	left: -5rem;
+	height: 20rem;
+	width: 20rem;
+	background: radial-gradient(circle, rgba(242, 103, 24, 0.7) 0%, rgba(242, 103, 24, 0.25) 40%, transparent 72%);
+	animation: driftOne 16s ease-in-out infinite;
+}
+
+.bg-glow-orb-two {
+	top: 18rem;
+	right: -6rem;
+	height: 24rem;
+	width: 24rem;
+	background: radial-gradient(circle, rgba(248, 157, 52, 0.62) 0%, rgba(248, 157, 52, 0.22) 42%, transparent 72%);
+	animation: driftTwo 22s ease-in-out infinite;
+}
+
+.bg-glow-orb-three {
+	bottom: -7rem;
+	left: 28%;
+	height: 16rem;
+	width: 16rem;
+	background: radial-gradient(circle, rgba(242, 103, 24, 0.42) 0%, rgba(242, 103, 24, 0.14) 38%, transparent 72%);
+	animation: driftThree 28s ease-in-out infinite;
+}
+
+.bg-particle {
+	position: absolute;
+	pointer-events: none;
+	border-radius: 9999px;
+	background: radial-gradient(circle, rgba(248, 157, 52, 0.95) 0%, rgba(242, 103, 24, 0.8) 38%, rgba(242, 103, 24, 0.15) 68%, transparent 100%);
+	box-shadow: 0 0 24px rgba(248, 157, 52, 0.35);
+	will-change: transform, opacity;
+}
+
+.bg-particle-one {
+	top: 8rem;
+	left: 18%;
+	height: 0.8rem;
+	width: 0.8rem;
+	animation: particleFloatOne 12s ease-in-out infinite;
+}
+
+.bg-particle-two {
+	top: 14rem;
+	right: 20%;
+	height: 1rem;
+	width: 1rem;
+	animation: particleFloatTwo 15s ease-in-out infinite;
+}
+
+.bg-particle-three {
+	top: 34rem;
+	left: 8%;
+	height: 1.1rem;
+	width: 1.1rem;
+	animation: particleFloatThree 18s ease-in-out infinite;
+}
+
+.bg-particle-four {
+	bottom: 18%;
+	right: 12%;
+	height: 0.7rem;
+	width: 0.7rem;
+	animation: particleFloatFour 13s ease-in-out infinite;
+}
+
+.bg-particle-five {
+	bottom: 8%;
+	left: 46%;
+	height: 0.9rem;
+	width: 0.9rem;
+	animation: particleFloatFive 20s ease-in-out infinite;
+}
+
+@keyframes driftOne {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.8;
+	}
+	33% {
+		transform: translate3d(28px, -18px, 0) scale(1.08);
+		opacity: 1;
+	}
+	66% {
+		transform: translate3d(12px, 16px, 0) scale(0.96);
+		opacity: 0.7;
+	}
+}
+
+@keyframes driftTwo {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.55;
+	}
+	50% {
+		transform: translate3d(-34px, 20px, 0) scale(1.12);
+		opacity: 0.9;
+	}
+}
+
+@keyframes driftThree {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.35;
+	}
+	50% {
+		transform: translate3d(0, -24px, 0) scale(1.18);
+		opacity: 0.7;
+	}
+}
+
+@keyframes particleFloatOne {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.5;
+	}
+	25% {
+		transform: translate3d(40px, -24px, 0) scale(1.15);
+		opacity: 1;
+	}
+	50% {
+		transform: translate3d(76px, 12px, 0) scale(0.95);
+		opacity: 0.75;
+	}
+	75% {
+		transform: translate3d(22px, 28px, 0) scale(1.08);
+		opacity: 0.9;
+	}
+}
+
+@keyframes particleFloatTwo {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.45;
+	}
+	25% {
+		transform: translate3d(-54px, 18px, 0) scale(1.2);
+		opacity: 1;
+	}
+	50% {
+		transform: translate3d(-96px, -10px, 0) scale(0.9);
+		opacity: 0.65;
+	}
+	75% {
+		transform: translate3d(-22px, -30px, 0) scale(1.1);
+		opacity: 0.85;
+	}
+}
+
+@keyframes particleFloatThree {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.35;
+	}
+	20% {
+		transform: translate3d(30px, -40px, 0) scale(1.18);
+		opacity: 0.95;
+	}
+	40% {
+		transform: translate3d(72px, -8px, 0) scale(0.92);
+		opacity: 0.7;
+	}
+	70% {
+		transform: translate3d(12px, 34px, 0) scale(1.12);
+		opacity: 0.88;
+	}
+}
+
+@keyframes particleFloatFour {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.35;
+	}
+	33% {
+		transform: translate3d(-36px, -24px, 0) scale(1.24);
+		opacity: 1;
+	}
+	66% {
+		transform: translate3d(18px, 22px, 0) scale(0.9);
+		opacity: 0.75;
+	}
+}
+
+@keyframes particleFloatFive {
+	0%,
+	100% {
+		transform: translate3d(0, 0, 0) scale(1);
+		opacity: 0.4;
+	}
+	25% {
+		transform: translate3d(26px, -28px, 0) scale(1.12);
+		opacity: 0.92;
+	}
+	50% {
+		transform: translate3d(72px, 18px, 0) scale(0.94);
+		opacity: 0.7;
+	}
+	75% {
+		transform: translate3d(12px, 40px, 0) scale(1.08);
+		opacity: 0.86;
+	}
+}
